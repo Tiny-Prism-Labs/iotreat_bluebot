@@ -1,0 +1,82 @@
+{
+    "plants": [
+        {
+            "plant_id": 102,
+            "cumulative_columns": [
+                "TOTAL COUNT OF SBR CYCLE COMPLETED",
+                "TOTAL COUNT OF BACKWASH COMPLETED",
+                "TOTAL FLOW TREATED WATER FM1 (TOTALIZER) m3",
+                "TOTAL POWER CONSUMPTION kW",
+                "AIR BLOWER AB1 TOTAL RUNTIME",
+                "AIR BLOWER AB2 TOTAL RUNTIME",
+                "SBR FEED PUMP P1A TOTAL RUNTIME",
+                "SBR FEED PUMP P1B TOTAL RUNTIME",
+                "DECANT PUMP P2A TOTAL RUNTIME",
+                "DECANT PUMP P2B TOTAL RUNTIME",
+                "FILTER FEED PUMP P3A TOTAL RUNTIME",
+                "FILTER FEED PUMP P3B TOTAL RUNTIME",
+                "HYPO DOSING PUMP TOTAL RUNTIME",
+                "TURBIDITY TREATED WATER OT1 NTU"
+            ]
+        },
+        {
+            "plant_id":101,
+            "cumulative_columns": [
+                "TOTAL COUNT OF SBR CYCLE COMPLETED",
+                "TOTAL COUNT OF BACKWASH COMPLETED",
+                "Total flow Treated water FM1 (totalizer) m3",
+                "TOTAL POWER CONSUMPTION kW",
+                "AIR BLOWER-1 TOTAL RUNTIME",
+                "AIR BLOWER-2 TOTAL RUNTIME",
+                "SBR FEED PUMP-1 TOTAL RUNTIME",
+                "SBR FEED PUMP-2 TOTAL RUNTIME",
+                "FILTER FEED PUMP-1 TOTAL RUNTIME",
+                "FILTER FEED PUMP-2 TOTAL RUNTIME",
+                "HYPO DOSING PUMP TOTAL RUNTIME",
+                "SCREW PUMP TOTAL RUNTIME"
+            ]
+        },
+        {
+            "plant_id":103,
+            "cumulative_columns": [
+                "Total flow raw water FM1 (totalizer) m3",
+                "PUMP-1 TOTAL RUNNING TIME IN HOURS",
+                "PUMP-2 TOTAL RUNNING TIME IN HOURS"
+            ]
+        },
+        {
+            "plant_id":104,
+            "cumulative_columns": [
+                "Total flow raw water FM1 (totalizer) m3",
+                "PUMP-1 TOTAL RUNNING TIME IN HOURS",
+                "PUMP-2 TOTAL RUNNING TIME IN HOURS"
+            ]
+        },
+        {
+            "plant_id":105,
+            "cumulative_columns": [
+                "Total flow treated water FM1 (totalizer) m3",
+                "Total power consumption kW",
+                "Air Blower 1 Total Run Hour",
+                "Air Blower 2 Total Run Hour",
+                "Raw Sewage Pump A Total Run Hour",
+                "Raw Sewage Pump B Total Run Hour",
+                "Filter Feed Pump A Total Run Hour",
+                "Filter Feed Pump B Total Run Hour",
+                "RAS/Centrifuge Pump Total Run Hour",
+                "Treated water Pump Total Run Hour"
+            ]
+        },
+        {
+            "plant_id":106,
+            "cumulative_columns": [
+                "TOTAL COUNT OF SBR CYCLE COMPLETED - SBR1",
+                "TOTAL COUNT OF SBR CYCLE COMPLETED - SBR2",
+                "Total flow treated water FM2 (totalizer) m3",
+                "Total flow raw water FM1 (totalizer) m3",
+                "Total power consumption kW"
+            ]
+        }
+
+    ]
+}
